@@ -20,4 +20,4 @@ PeakFly to dziennik treningowy na iPhone'a i Apple Watch. Nie zakładasz konta, 
 Trening usuniesz w Historii. Wszystkie dane z telefonu i zegarka znikają po odinstalowaniu aplikacji. Kopie usuniesz w aplikacji Pliki a treningi w Zdrowiu w aplikacji Zdrowie.
 
 ## Kontakt
-peakfly@sajenko.com
+contact@sajenko.com

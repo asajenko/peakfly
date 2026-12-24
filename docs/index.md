@@ -6,7 +6,7 @@ title: PeakFly – pomoc / Help
 
 [Polityka prywatności (polski)](pl.html) · [Privacy Policy (English)](en.html)
 
-Kontakt / Contact: **peakfly@sajenko.com**
+Kontakt / Contact: **contact@sajenko.com**
 
 ## Pomoc
 

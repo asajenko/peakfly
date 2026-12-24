@@ -20,4 +20,4 @@ PeakFly is a workout log for iPhone and Apple Watch. There is no account, and th
 Delete a workout in History. All data on the phone and the watch is removed when you uninstall the app. Backups can be deleted in the Files app and workouts in Health in the Health app.
 
 ## Contact
-peakfly@sajenko.com
+contact@sajenko.com
